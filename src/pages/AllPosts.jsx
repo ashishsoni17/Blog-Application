@@ -12,7 +12,7 @@ function AllPosts() {
         }
     })
   return (
-    <div className='w-full py-8'>
+    <div className='container mx-auto px-6 py-12'>
         <Container>
             <div className='flex flex-wrap'>
                 {posts.map((post) => (
