@@ -53,12 +53,12 @@ export class Service{
         }
     }
     
-    async deletePost({slug}){
+    async deletePost(documentId){
         try {
             await this.databases.deleteDocument(
                 conf.appwriteDatabaseId,
                 conf.appwriteCollectionId,
-                slug
+                documentId
             )
             return true;
         } catch (error) {

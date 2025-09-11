@@ -6,7 +6,7 @@ function Footer() {
   const status = useSelector((state) => state.auth.status);
 
   return status ? (
-    <footer className='container mx-auto px-6 py-8 mt-16 border-t border-slate-300 bg-slate-100'>
+    <footer className='w-full mx-auto px-6 py-8 mt-16 border-t border-slate-300 bg-slate-100'>
 
     <div className='flex flex-col sm:flex-row justify-between items-center gap-6'>
 

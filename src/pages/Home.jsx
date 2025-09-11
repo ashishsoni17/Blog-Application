@@ -29,11 +29,11 @@ function Home() {
         )
     }
     return (
-        <div className='w-full py-8'>
+        <div className='container mx-auto px-6 py-12'>
             <Container>
-                <div className='flex flex-wrap'>
+                <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6'>
                     {posts.map((post) => (
-                        <div key={post.$id} className='p-2 w-1/4'>
+                        <div key={post.$id} className='p-2'>
                             <PostCard {...post} />
                         </div>
                     ))}
