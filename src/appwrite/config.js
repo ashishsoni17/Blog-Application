@@ -11,7 +11,7 @@ export class Service{
             .setEndpoint(conf.appwriteURL)
             .setProject(conf.appwriteProjectId);
             this.databases = new Databases(this.client);
-            this.bucket = new Storage(this.client);   
+            this.bucket = new Storage(this.client);       //Storage 
     }
 
     async createPost({title,slug,content,featuredImage,status,userId}){
@@ -19,7 +19,9 @@ export class Service{
             return await this.databases.createDocument(
                 conf.appwriteDatabaseId,
                 conf.appwriteCollectionId,
-                slug,{
+                //Slug is used for document ID / can use ID.unique()
+                slug,      
+                {
                     title,
                     content,
                     featuredImage,
@@ -32,6 +34,7 @@ export class Service{
         }
     }
 
+    //document ID is required to update post
     async updatePost(slug, {title,content,featuredImage,status}){
         try {
             return await this.databases.updateDocument(
@@ -50,12 +53,12 @@ export class Service{
         }
     }
     
-    async deletePost({slug}){
+    async deletePost(documentId){
         try {
             await this.databases.deleteDocument(
                 conf.appwriteDatabaseId,
                 conf.appwriteCollectionId,
-                slug
+                documentId
             )
             return true;
         } catch (error) {
@@ -126,5 +129,6 @@ export class Service{
     }
 }
 
+// creating the object of Service class and then exporting the object.
 const service = new Service() 
 export default service;

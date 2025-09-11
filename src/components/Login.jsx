@@ -6,6 +6,7 @@ import {useDispatch} from "react-redux"
 import authService from "../appwrite/auth"
 import {useForm} from "react-hook-form"
 
+
 function Login() {
     const navigate = useNavigate()
     const dispatch = useDispatch()
@@ -28,7 +29,7 @@ function Login() {
 
   return (
     <div
-    className='flex items-center justify-center w-full'
+    className='m-5 flex items-center justify-center w-full'
     >
         <div className={`mx-auto w-full max-w-lg bg-gray-100 rounded-xl p-10 border border-black/10`}>
         <div className="mb-2 flex justify-center">
@@ -71,7 +72,7 @@ function Login() {
                 />
                 <Button
                 type="submit"
-                className="w-full"
+                className="w-full hover:bg-blue-700"
                 >Sign in</Button>
             </div>
         </form>

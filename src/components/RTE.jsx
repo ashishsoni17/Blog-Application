@@ -1,4 +1,3 @@
-import React from 'react'
 import {Editor } from '@tinymce/tinymce-react';
 import {Controller } from 'react-hook-form';
 
@@ -15,7 +14,7 @@ export default function RTE({name, control, label, defaultValue =""}) {
     render={({field: {onChange}}) => (
         <Editor
         initialValue={defaultValue}
-        apiKey='vnbrs9v3gv56m9t9a3cdwi8iayp15egvfiscj1ksz68kmpk4q'
+        apiKey= {import.meta.env.VITE_TINY_MCE_API_KEY}
         init={{
             initialValue: defaultValue,
             height: 500,
