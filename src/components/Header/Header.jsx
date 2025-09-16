@@ -37,10 +37,10 @@ function Header() {
   ];
 
   return (
-    <header className="w-full py-3 bg-slate-100 shadow-md">
+    <header className="w-full py-1 md:py-3 bg-slate-100 shadow-md">
       <Container>
-        <nav className="container px-6 py-2 flex justify-between items-center">
-          <div className="mr-4">
+        <nav className="px-1 md:px-6 py-2 flex justify-between items-center">
+          <div className="mr-1 md:mr-6">
             <Link to="/">
               <Logo />
             </Link>
@@ -54,8 +54,8 @@ function Header() {
                   <button
                     onClick={() => navigate(item.slug)}
                     className={`${
-                      isActive ? "bg-sky-300 text-md text-slate-600" : ""
-                    } inline-bock px-6 py-2 duration-200 text-slate-600 hover:text-sky-400 rounded-lg`}
+                      isActive ? "bg-sky-300 md:text-md text-slate-600" : ""
+                    } inline-bock px-3 md:px-6  py-2 duration-200 text-slate-600 hover:text-sky-400 rounded-lg`}
                   >
                     {item.name}
                   </button>

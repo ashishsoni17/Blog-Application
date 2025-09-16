@@ -18,7 +18,7 @@ export default function Logo() {
       <text
         x="0"
         y="80"
-        fontSize="70"
+        fontSize="60"
         fontWeight="700"
         fill= '#3B82F6'
       >
