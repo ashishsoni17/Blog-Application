@@ -39,7 +39,7 @@ function Header() {
   return (
     <header className="w-full py-3 bg-slate-100 shadow-md">
       <Container>
-        <nav className="container mx-auto px-6 py-2 flex justify-between items-center">
+        <nav className="container px-6 py-2 flex justify-between items-center">
           <div className="mr-4">
             <Link to="/">
               <Logo />

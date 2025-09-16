@@ -24,7 +24,7 @@ function App() {
   }, [dispatch]) 
   
   return !loading ? (
-    <div className='min-h-screen flex flex-col bg-off-white font-sans text-charcoal'>
+    <div className='flex flex-col bg-off-white font-sans text-charcoal'>
         <Header />
         <main className='flex-1'>
           <Outlet />

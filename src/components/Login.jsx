@@ -29,9 +29,9 @@ function Login() {
 
   return (
     <div
-    className='m-5 flex items-center justify-center w-full'
+    className='pt-10 flex items-center justify-center w-full'
     >
-        <div className={`mx-auto w-full max-w-lg bg-gray-100 rounded-xl p-10 border border-black/10`}>
+        <div className={`mx-auto w-full max-w-sm md:max-w-md bg-gray-100 rounded-xl p-10 border border-black/10`}>
         <div className="mb-2 flex justify-center">
                     <span className="inline-block w-full max-w-[100px]">
                         <Logo width="100%" />
